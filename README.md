@@ -51,29 +51,24 @@ b.  KCL:
 7.   Take readings for different values of input voltage and tabulate them. 
 
 
-
-## CIRCUIT DIAGRAM
-### a. KVL
-<img width="600" height="600" alt="WhatsApp Image 2026-10-23 at 22 41 05" src="https://github.com/user-attachments/assets/891351e9-5971-4fc6-9328-392f8da53f3a" />
-
-
-### b. KCL
-<img width="600" height="600" alt="WhatsApp Image 2026-10-23 at 22 41 05" src="https://github.com/user-attachments/assets/976baa5d-175c-4271-aa90-cc1c23f77126" />
-
-
 ## Calculation
 ### a. KVL
-<img width="600" height="600" alt="kvlcal" src="https://github.com/user-attachments/assets/d2efab0d-9a7e-44e6-a9b9-2493b49aecea" />
+
+<img width="1600" height="1208" alt="beee 1st exp 1" src="https://github.com/user-attachments/assets/870508bb-3d71-4b4e-b7a6-91c80149ff20" />
 
 ### b. KCL
-<img width="600" height="600" alt="kclcal" src="https://github.com/user-attachments/assets/a9c15c97-8522-4607-8959-c49ac825fe52" />
+
+<img width="1375" height="1600" alt="beee 1st exp 2" src="https://github.com/user-attachments/assets/f28914bf-3b25-4ff9-8373-5a182571ce2a" />
+
 
 ## Tabulation
 ### a. KVL
-<img width="1000" height="300" alt="KVLTABLE" src="https://github.com/user-attachments/assets/d35880bc-880e-44f2-9243-3658ee234f7b" />
+
+<img width="1600" height="900" alt="beee 1st exp 3" src="https://github.com/user-attachments/assets/5ae6e9e3-d556-4a39-91d0-92f1313f9d47" />
 
 ### b. KCL
-<img width="1000" height="300" alt="KCLTABLE" src="https://github.com/user-attachments/assets/3936360c-f179-4099-8fa9-bf792ac1d326" />
+
+<img width="1600" height="664" alt="beee 1sr exp 4" src="https://github.com/user-attachments/assets/e1337899-ae39-47e1-a315-e7ccf7cf410b" />
 
 ## RESULT:
 
